@@ -1,3 +1,15 @@
 # Credentials
 .env
+
+# Python
 venv
+__pycache__/
+*.bin
+.DS_Store
+
+# Database
+*.db
+
+# Logs
+*.log
+erro_*.png
